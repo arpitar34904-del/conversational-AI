@@ -1,0 +1,12 @@
+# Core Flask Web Framework & Environment Management
+Flask>=3.0.0
+python-dotenv>=1.0.0
+Werkzeug>=3.0.0
+Jinja2>=3.1.0
+
+# Optional Google Gemini Official Python SDKs (Direct REST fallback also included)
+google-genai>=0.1.0
+google-generativeai>=0.8.0
+
+# Optional Testing & Development Tools
+pytest>=7.4.0
